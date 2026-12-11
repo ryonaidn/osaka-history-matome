@@ -631,7 +631,7 @@ nav.main-menu button.active{background:#f2f7f5;color:#0f4c5c;border-bottom-color
     </div>
   </div>
 </header>
-<nav class="main-menu" aria-label="メインメニュー"><div class="wrap menu-scroll" id="mainMenu"><button id="homeBtn" type="button" class="active">まとめ</button><button id="mapBtn" type="button">マップ</button><button id="textbookBtn" type="button" aria-expanded="false">歴史教科書</button><button id="encyBtn" type="button" aria-expanded="false">百科事典</button><button id="chronoBtn" type="button" aria-expanded="false">年表</button><button id="courseBtn" type="button" aria-expanded="false">散策コース</button><button id="relBtn" type="button" aria-expanded="false">家系図</button><button id="mikataBtn" type="button" aria-expanded="false">見方・曼荼羅</button><button id="theoryBtn" type="button" aria-expanded="false">諸説</button><button id="litBtn" type="button" aria-expanded="false">文学</button><button id="toraiBtn" type="button" aria-expanded="false">渡来人</button><button id="yakuBtn" type="button" aria-expanded="false">役職</button><button id="favBtn" type="button" aria-expanded="false">お気に入り</button><button id="memoBtn" type="button" aria-expanded="false">メモ欄</button><button id="aiBtn" type="button" aria-expanded="false">AIに聞く</button><button id="discussBtn" type="button" aria-expanded="false">議論場所</button><button class="menu-sub" id="apiGuideBtn" type="button" aria-expanded="false">APIキー入手方法</button></div></nav>
+<nav class="main-menu" aria-label="メインメニュー"><div class="wrap menu-scroll" id="mainMenu"><button id="homeBtn" type="button" class="active">まとめ</button><button id="mapBtn" type="button">マップ</button><button id="textbookBtn" type="button" aria-expanded="false">歴史教科書</button><button id="encyBtn" type="button" aria-expanded="false">百科事典</button><button id="chronoBtn" type="button" aria-expanded="false">年表</button><button id="courseBtn" type="button" aria-expanded="false">散策コース</button><button id="relBtn" type="button" aria-expanded="false">家系図</button><button id="mikataBtn" type="button" aria-expanded="false">見方・曼荼羅</button><button id="theoryBtn" type="button" aria-expanded="false">諸説</button><button id="litBtn" type="button" aria-expanded="false">文学</button><button id="toraiBtn" type="button" aria-expanded="false">渡来人</button><button id="yakuBtn" type="button" aria-expanded="false">役職</button><button id="celebBtn" type="button" aria-expanded="false">著名人</button><button id="favBtn" type="button" aria-expanded="false">お気に入り</button><button id="memoBtn" type="button" aria-expanded="false">メモ欄</button><button id="aiBtn" type="button" aria-expanded="false">AIに聞く</button><button id="discussBtn" type="button" aria-expanded="false">議論場所</button><button class="menu-sub" id="apiGuideBtn" type="button" aria-expanded="false">APIキー入手方法</button></div></nav>
 <nav class="cats" id="catBar" aria-label="記事カテゴリ"><div class="wrap cats-head"><span class="cats-label">記事カテゴリで絞り込む</span></div><div class="wrap" id="catNav"></div></nav>
 <div class="wrap">
   <div id="todayBox" hidden></div>
@@ -929,6 +929,17 @@ nav.main-menu button.active{background:#f2f7f5;color:#0f4c5c;border-bottom-color
     <div class="tag-row" id="yakuTags"></div>
     <div id="yakuBody"><p>「役職」を開くと読み込みます。</p></div>
   </section>
+  <section class="aipanel" id="celebPanel" hidden>
+    <h2>大阪ゆかりの著名人</h2>
+    <p class="ai-note">大阪府域で生まれた人、大阪で活動した人、大阪を拠点にした人を、政治・武将、商人・実業家、文人・芸能、学者・科学・医療、宗教・社会、スポーツの分野と、古代・中世・近世・近代・現代の時代で分けてまとめています。生没年月日は分かる範囲で記し、伝承や諸説がある場合はその旨を書いています。存命の人物は公知の事実のみを載せています。百科事典や家系図に項目がある人物は、カード内のボタンからつながります。タグは複数選択でき、選んだタグをすべて含む人物だけを表示します（AND）。</p>
+    <div class="ency-tools"><input type="search" id="celebSearch" placeholder="人物名・読み・地名・業績で検索" aria-label="著名人検索"></div>
+    <div class="ency-chips" id="celebCats" aria-label="著名人の分野"></div>
+    <div class="ency-chips" id="celebEras" aria-label="著名人の時代"></div>
+    <div class="ency-tools"><input type="search" id="celebTagSearch" placeholder="タグを検索（例：堺、文楽、野球）" aria-label="著名人タグ検索"></div>
+    <div class="selected-tags" id="celebSelectedTags"></div>
+    <div class="tag-row" id="celebTags"></div>
+    <div id="celebBody"><p>「著名人」を開くと読み込みます。</p></div>
+  </section>
   <section class="aipanel" id="memoPanel" hidden>
     <h2>メモ欄</h2>
     <p class="ai-note">サイト全体で使えるメモ欄です。メモはこの端末のブラウザ内（localStorage）にだけ保存され、サーバーには送られません。端末やブラウザを変えると引き継がれません。</p>
@@ -959,7 +970,7 @@ nav.main-menu button.active{background:#f2f7f5;color:#0f4c5c;border-bottom-color
 <footer>
   <div class="wrap">
     <div id="lastUpdated"></div>
-    <div>大阪歴史まとめ バージョン v1.1</div>
+    <div>大阪歴史まとめ バージョン v1.2</div>
   </div>
 </footer>
 <div id="tbMarkerBar" hidden></div>
@@ -2836,7 +2847,7 @@ document.getElementById("theoryBtn").addEventListener("click",()=>{
 (function(){
   var PANELS=[["aiBtn","aiPanel"],["discussBtn","discussionPanel"],["apiGuideBtn","apiGuidePanel"],
     ["textbookBtn","textbookPanel"],["encyBtn","encyPanel"],["favBtn","favPanel"],
-    ["chronoBtn","chronoPanel"],["courseBtn","coursePanel"],["relBtn","relPanel"],["mikataBtn","mikataPanel"],["theoryBtn","theoryPanel"],["litBtn","litPanel"],["toraiBtn","toraiPanel"],["yakuBtn","yakuPanel"],["memoBtn","memoPanel"]];
+    ["chronoBtn","chronoPanel"],["courseBtn","coursePanel"],["relBtn","relPanel"],["mikataBtn","mikataPanel"],["theoryBtn","theoryPanel"],["litBtn","litPanel"],["toraiBtn","toraiPanel"],["yakuBtn","yakuPanel"],["celebBtn","celebPanel"],["memoBtn","memoPanel"]];
   var view="matome"; // matome | map | panel
   function el(id){return document.getElementById(id);}
   function openPanelBtn(){
@@ -3235,6 +3246,101 @@ makeTab({btn:"yakuBtn",panel:"yakuPanel",body:"yakuBody",search:"yakuSearch",cat
 })();
 </script>
 
+
+<script>
+/* v1.2 著名人枠 */
+(function(){
+let data=null, cat="すべて", era="すべて", sel=new Set();
+const CAT_ORDER=["政治・武将","商人・実業家","文人・芸能","学者・科学・医療","宗教・社会","スポーツ"];
+const ERA_ORDER=["古代","中世","近世","近代","現代"];
+async function load(){
+  const body=document.getElementById("celebBody");
+  if(!data){try{const r=await fetch("celebrities.json?t="+Date.now());data=await r.json();}catch(e){body.textContent="データの読み込みに失敗しました。";return;}}
+  render();
+}
+function field(div,label,text){
+  if(!text)return;
+  const p=document.createElement("p");
+  const b=document.createElement("span");b.className="theory-label";b.textContent=label+"：";p.appendChild(b);
+  p.appendChild(document.createTextNode(text));div.appendChild(p);
+}
+function chips(id,values,current,setter){
+  const box=document.getElementById(id);box.innerHTML="";
+  values.forEach(c=>{const b=document.createElement("button");b.type="button";
+    b.className="ency-chip"+(current===c?" on":"");b.textContent=c;
+    b.onclick=()=>{setter(c);render();};box.appendChild(b);});
+}
+function render(){
+  if(!data)return;
+  const body=document.getElementById("celebBody");body.innerHTML="";
+  const q=(document.getElementById("celebSearch").value||"").trim();
+  chips("celebCats",["すべて",...CAT_ORDER.filter(c=>data.some(x=>x.category===c))],cat,c=>cat=c);
+  chips("celebEras",["すべて",...ERA_ORDER.filter(c=>data.some(x=>x.era===c))],era,c=>era=c);
+  const allTags=[...new Set(data.flatMap(x=>x.tags||[]))].sort();
+  if(typeof renderTagUI==="function")renderTagUI("celebTags","celebSelectedTags",allTags,sel,render,"celebTagSearch");
+  let shown=0;
+  data.forEach(x=>{
+    if(cat!=="すべて"&&x.category!==cat)return;
+    if(era!=="すべて"&&x.era!==era)return;
+    if(q&&!JSON.stringify(x).includes(q))return;
+    if(sel.size&&![...sel].every(t=>(x.tags||[]).includes(t)))return;
+    shown++;
+    const div=document.createElement("article");div.className="theory-theme";
+    const head=document.createElement("div");head.className="theory-era";
+    head.textContent=[x.category,x.era].filter(Boolean).join("／");div.appendChild(head);
+    const h3=document.createElement("h3");
+    h3.textContent=x.name+(x.reading?"（"+x.reading+"）":"");div.appendChild(h3);
+    if(x.tags&&x.tags.length){const tr=document.createElement("div");tr.className="tag-row";
+      x.tags.forEach(tag=>{const b=document.createElement("button");b.type="button";b.className="tag-chip"+(sel.has(tag)?" on":"");b.textContent="#"+tag;b.onclick=()=>{sel.has(tag)?sel.delete(tag):sel.add(tag);render();};tr.appendChild(b);});
+      div.appendChild(tr);}
+    field(div,"生没",x.dates);
+    field(div,"出身・大阪とのゆかり",x.origin);
+    field(div,"業績",x.achievements);
+    if(x.ency||x.rel){
+      const lr=document.createElement("div");lr.className="tag-row";
+      if(x.ency){const b=document.createElement("button");b.type="button";b.className="ency-chip";b.textContent="百科事典で見る";
+        b.onclick=async()=>{const panel=document.getElementById("encyPanel");
+          if(panel.hidden)document.getElementById("encyBtn").click();
+          if(typeof loadEncy==="function"){await loadEncy();
+            const t=(typeof encyItems!=="undefined"&&encyItems)?encyItems.find(e=>e.name===x.ency):null;
+            if(t&&typeof showEncy==="function")showEncy(t);
+            else{document.getElementById("encySearch").value=x.ency;if(typeof renderEncy==="function")renderEncy();}}
+          window.scrollTo({top:0,behavior:"smooth"});};
+        lr.appendChild(b);}
+      if(x.rel){const b=document.createElement("button");b.type="button";b.className="ency-chip";b.textContent="家系図で見る（"+x.rel+"）";
+        b.onclick=()=>{const panel=document.getElementById("relPanel");
+          if(panel.hidden)document.getElementById("relBtn").click();
+          let tries=0;const iv=setInterval(()=>{tries++;
+            const selEl=document.querySelector("#relBody select");
+            if(selEl){const opt=[...selEl.options].find(o=>o.textContent.startsWith(x.rel));
+              if(opt){selEl.value=opt.value;selEl.dispatchEvent(new Event("change",{bubbles:true}));}
+              clearInterval(iv);}
+            else if(tries>20)clearInterval(iv);},150);
+          window.scrollTo({top:0,behavior:"smooth"});};
+        lr.appendChild(b);}
+      div.appendChild(lr);
+    }
+    if(x.sources&&x.sources.length){const sd=document.createElement("div");sd.className="theory-sources";
+      sd.appendChild(document.createTextNode("出典："));
+      x.sources.forEach(src=>{if(src.url){const a=document.createElement("a");a.href=src.url;a.target="_blank";a.rel="noopener";a.textContent=src.name;sd.appendChild(a);}else{const sp=document.createElement("span");sp.textContent=src.name+"　";sd.appendChild(sp);}});
+      div.appendChild(sd);}
+    body.appendChild(div);
+  });
+  const head=document.createElement("p");head.className="ai-note";
+  const counts=CAT_ORDER.map(c=>c+" "+data.filter(x=>x.category===c).length+"人").join("、");
+  head.textContent="表示 "+shown+"人／全"+data.length+"人（"+counts+"）";
+  body.insertBefore(head,body.firstChild);
+  if(!shown){const p=document.createElement("p");p.textContent="該当する人物がありません。";body.appendChild(p);}
+}
+document.getElementById("celebBtn").addEventListener("click",function(){
+  const panel=document.getElementById("celebPanel");panel.hidden=!panel.hidden;
+  this.setAttribute("aria-expanded",String(!panel.hidden));if(!panel.hidden)load();
+});
+document.getElementById("celebSearch").addEventListener("input",render);
+document.getElementById("celebTagSearch").addEventListener("input",render);
+})();
+</script>
+
 <script>
 /* 用語タップ／ホバー解説（ホバーは0.8秒停滞で表示・小項目内は初出のみ） */
 (function(){
@@ -3545,11 +3651,11 @@ if(dict)return true;
 if(building)return building;
 building=(async()=>{
 dict=new Map();
-const [ency,yaku,torai,theories,lit,mikata,chrono,courses,articles,relations,oldmaps]=await Promise.all([
+const [ency,yaku,torai,theories,lit,mikata,chrono,courses,articles,relations,oldmaps,celeb]=await Promise.all([
 fetchJSON("encyclopedia.json"),fetchJSON("yakushoku.json"),fetchJSON("toraijin.json"),
 fetchJSON("theories.json"),fetchJSON("literature.json"),fetchJSON("mikata.json"),
 fetchJSON("chronology.json"),fetchJSON("courses.json"),fetchJSON("data.json"),
-fetchJSON("relations.json"),fetchJSON("oldmaps.json")
+fetchJSON("relations.json"),fetchJSON("oldmaps.json"),fetchJSON("celebrities.json")
 ]);
 if(ency&&Array.isArray(ency.entries))ency.entries.forEach(e=>{
 addEntry(e.name,e.reading,e.category,[e.summary,e.highlights,e.location,e.era].filter(Boolean).join(" "),"ency",e.name);
@@ -3557,6 +3663,7 @@ addEntry(e.name,e.reading,e.category,[e.summary,e.highlights,e.location,e.era].f
 });
 if(Array.isArray(yaku))yaku.forEach(e=>addEntry(e.name,e.reading,"役職",e.role||e.transition,"yaku",e.name));
 if(Array.isArray(torai))torai.forEach(e=>addEntry(e.name,e.reading,"渡来人",e.deeds||e.origin,"torai",e.name));
+if(Array.isArray(celeb))celeb.forEach(e=>addEntry(e.name,e.reading,"著名人・"+(e.category||""),[e.dates,e.origin,e.achievements].filter(Boolean).join(" "),"celeb",e.name));
 if(Array.isArray(theories))theories.forEach(t=>{
 addEntry(t.theme,"","諸説",[t.question,t.consensus].filter(Boolean).join(" "),"theory",t.theme);
 (t.related||[]).forEach(r=>addEntry(r,"","諸説関連",t.question,"theory",t.theme));
@@ -3757,6 +3864,7 @@ const LINK_MAP={
 ency:["encyBtn","encyPanel","encySearch","百科事典で見る"],
 yaku:["yakuBtn","yakuPanel","yakuSearch","役職タブで見る"],
 torai:["toraiBtn","toraiPanel","toraiSearch","渡来人タブで見る"],
+celeb:["celebBtn","celebPanel","celebSearch","著名人タブで見る"],
 theory:["theoryBtn","theoryPanel","theorySearch","諸説タブで見る"],
 lit:["litBtn","litPanel","litSearch","文学タブで見る"],
 mikata:["mikataBtn","mikataPanel","mikataSearch","見方・曼荼羅で見る"],
