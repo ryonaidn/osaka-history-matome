@@ -1,0 +1,132 @@
+[
+ {
+  "title": "石山合戦配陣図",
+  "era": "江戸時代中期作成とされる（1576年の合戦を描く）",
+  "holder": "大阪城天守閣",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ishiyama2.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ishiyama2.jpg",
+  "license": "Public domain",
+  "description": "第三次石山合戦（1576年）の配陣図。中央左上方に石山御堂、渡辺橋を挟んで織田信長本陣が記される。上下が東西、左右が北南で、淀川・大和川は東から西へ流れ、図の下は大阪湾。現在の大阪市中心部全域が範囲と推定される。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "増補大坂図（Zōho Ōsaka zu）",
+  "era": "1767年",
+  "holder": "ブリティッシュコロンビア大学図書館（UBC Library）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Revised_plan_of_%C5%8Csaka_%2814536131956%29.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Revised_plan_of_%C5%8Csaka_(14536131956).jpg",
+  "license": "No known copyright restrictions（Flickr Commons）",
+  "description": "江戸中期の大坂市街図。堀川と町割、城下の広がりを読むことができる。UBC図書館の徳川時代日本地図コレクション資料。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "住吉社細見絵図",
+  "era": "明和8年（1771）刊",
+  "holder": "大阪歴史博物館展示資料",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%E4%BD%8F%E5%90%89%E7%A4%BE%E7%B4%B0%E8%A6%8B%E7%B5%B5%E5%9B%B3_%28%E6%98%8E%E5%92%8C8%E5%B9%B4%E5%88%8A%29.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%8F%E5%90%89%E7%A4%BE%E7%B4%B0%E8%A6%8B%E7%B5%B5%E5%9B%B3_(%E6%98%8E%E5%92%8C8%E5%B9%B4%E5%88%8A).JPG",
+  "license": "Public domain",
+  "description": "住吉社の境内と周辺を細かく描いた絵図。社殿・反橋・松原と参詣の様子から江戸期の住吉信仰の景観が分かる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "摂州大坂絵図（Sesshū Ōsaka ezu）",
+  "era": "1800年",
+  "holder": "ブリティッシュコロンビア大学図書館（UBC Library）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Plan_of_%C5%8Csaka%2C_Settsu_Province_%2814558466767%29.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Plan_of_%C5%8Csaka,_Settsu_Province_(14558466767).jpg",
+  "license": "No known copyright restrictions（Flickr Commons）",
+  "description": "蔀関月（Shitomi Kangetsu）作とされる摂州大坂の絵図。江戸後期の大坂三郷と堀川網を読む資料。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "増脩改正摂州大阪地図",
+  "era": "1844年（原版は文化3年・1806年系）",
+  "holder": "ブリティッシュコロンビア大学図書館（UBC Library）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Z%C5%8Dsh%C5%AB_kaisei_Sessh%C5%AB_%C5%8Csaka_chizu_%2814006182330%29.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Z%C5%8Dsh%C5%AB_kaisei_Sessh%C5%AB_%C5%8Csaka_chizu_(14006182330).jpg",
+  "license": "No known copyright restrictions（Flickr Commons）",
+  "description": "岡田玉山（岡田尚友）作とされる大坂の大絵図系資料。町名・橋・堀川が詳しく、江戸後期の都市構造を知る手がかりになる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "淀川筋之図",
+  "era": "1847年",
+  "holder": "ブリティッシュコロンビア大学図書館（UBC Library）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Map_of_the_area_along_the_Yodo_river.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Map_of_the_area_along_the_Yodo_river.jpg",
+  "license": "No known copyright restrictions（Flickr Commons）",
+  "description": "淀川沿いの地域を描く図。京と大坂を結ぶ淀川水運と沿岸集落の関係を読むことができる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "萬壽大阪細見圖",
+  "era": "文久3年（1863）",
+  "holder": "米国議会図書館（Library of Congress）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Manju_%C5%8Csaka_saiken_zu._LOC_80695485.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Manju_%C5%8Csaka_saiken_zu._LOC_80695485.jpg",
+  "license": "Public domain",
+  "description": "木版の大坂細見図。北を左に置く向きで、名所や町名が記される。右下に貼り継ぎの拡張部がある議会図書館所蔵本。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "改正増補国宝大阪全図",
+  "era": "1863年",
+  "holder": "ブリティッシュコロンビア大学図書館（UBC Library）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Revised_and_enlarged_plan_of_%C5%8Csaka%2C_National_Treasure_%2815206455779%29.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Revised_and_enlarged_plan_of_%C5%8Csaka,_National_Treasure_(15206455779).jpg",
+  "license": "No known copyright restrictions（Flickr Commons）",
+  "description": "幕末の大坂全図。開港期を迎える大坂の町割と水路網を、明治の市街図と比較して読むことができる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "堀城絵図",
+  "era": "明治初期作成とされる『東摂城址図誌』所載",
+  "holder": "大阪府立中之島図書館",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Hori.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hori.jpg",
+  "license": "Public domain",
+  "description": "東摂城址図誌に掲載された堀城（摂津）の絵図。大阪地域の城跡を明治初期に記録した資料の一つ。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "大阪実測図（福島区付近）",
+  "era": "明治20年（1887）版権届・明治21年出版",
+  "holder": "大阪市立中央図書館",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Osaka-Fukushima-map-1887.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Osaka-Fukushima-map-1887.jpg",
+  "license": "Public domain",
+  "description": "内務省地理局『大阪実測図』の一部で、現在の福島区付近を描く。近代測量による市街地の姿と河川・橋の配置が分かる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "大阪実測図（大阪城付近）",
+  "era": "明治20年（1887）版権届・明治21年出版",
+  "holder": "大阪市立中央図書館",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/OsakaCastle-map-1887.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:OsakaCastle-map-1887.jpg",
+  "license": "Public domain",
+  "description": "内務省地理局『大阪実測図』の一部で大阪城付近を描く。陸軍用地となった城跡と周辺市街の関係が読み取れる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "最新実測大阪市街全図（北区・福島区付近）",
+  "era": "明治35年（1902）",
+  "holder": "ブリティッシュコロンビア大学図書館（UBC Library）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Recently_measured%2C_new_map_of_%C5%8Csaka_%2815206523080%29.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Recently_measured,_new_map_of_%C5%8Csaka_(15206523080).jpg",
+  "license": "No known copyright restrictions（Flickr Commons）",
+  "description": "大渕渉作とされる1902年の大阪市新地図。市制施行後の大阪市の広がりと交通網の発達を読む資料。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "最新実測 大阪市街全図（北区・福島区付近）",
+  "era": "明治40年（1907）1月15日発行",
+  "holder": "大阪市立中央図書館",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Osaka-map-1907.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Osaka-map-1907.jpg",
+  "license": "Public domain",
+  "description": "地理専攻會作『最新実測 大阪市街全図』の一部。現在の北区・福島区付近を描き、近代都市化の進む大阪の姿が分かる。",
+  "overlay_bounds": null
+ }
+]
