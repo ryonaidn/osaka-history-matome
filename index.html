@@ -561,7 +561,7 @@ body>.wrap,footer .wrap{zoom:var(--fontScale,1)}
 @media (prefers-color-scheme:dark){#glossPopup{background:#24301c;color:#f0f4e2;border-color:#a8c256}#glossPopup .gloss-reading{color:#c3d0aa}.gloss-term{border-bottom-color:#a8c256;background:rgba(168,194,86,.2)}}
 </style>
 <style>
-/* 大阪版 v1.0 水都の青×大阪城の緑青×金のシャチホコ */
+/* 大阪版 v1.1 水都の青×大阪城の緑青×金のシャチホコ */
 :root{--paper:#f2f7f5;--surface:#fdfffe;--surface2:#e2efec;--line:#bfd8d2;--green:#175e63;--green2:#1f7a7d;--accent:#175e63;--gold:#c9a227;--ink:#1c2b2a;--muted:#4d625f;--shadow:0 1px 3px rgba(23,94,99,.10),0 6px 18px rgba(23,94,99,.06)}
 body{background:linear-gradient(180deg,#e4f0ee,#fdfffe 320px);color:var(--ink)}
 a{color:#14555a}::selection{background:#cfe6df}:focus-visible{outline-color:rgba(31,122,125,.65)}
@@ -816,7 +816,7 @@ nav.main-menu button.active{background:#f2f7f5;color:#0f4c5c;border-bottom-color
   </section>
   <section class="aipanel textbook" id="textbookPanel" hidden>
     <h2>大阪の歴史教科書</h2>
-    <p class="ai-note">大阪の歴史を、旧石器・縄文・弥生・古墳時代から近代まで章立てで順に読める教科書形式のまとめです。本文は当サイトの言葉で書き、諸説ある事柄は明記しています。画像はライセンスを確認できたもののみを使い、出典・作者・ライセンスを添えています。</p>
+    <p class="ai-note">大阪の歴史を、旧石器・縄文・弥生・古墳時代から2025年大阪・関西万博まで、6章（各章2万字超・全体15万字超）で順に読める教科書形式のまとめです。本文は当サイトの言葉で書き、諸説ある事柄は明記しています。画像はライセンスを確認できたもののみを使い、出典・作者・ライセンスを添えています。</p>
     <div class="tb-notes-toolbar">
       <button id="tbNotesToggle" type="button" aria-expanded="false">メモ・付箋・マーカー一覧</button>
       <span style="font-size:13px;color:var(--muted)">章・節の「付箋」ボタンでメモを付けられます。本文を選択するとマーカー（蛍光ペン）を引けます。保存先はこの端末のブラウザ内（localStorage）で、公開掲示板ではありません。端末やブラウザを変えると引き継がれません。</span>
@@ -959,7 +959,7 @@ nav.main-menu button.active{background:#f2f7f5;color:#0f4c5c;border-bottom-color
 <footer>
   <div class="wrap">
     <div id="lastUpdated"></div>
-    <div>大阪歴史まとめ バージョン v1.0</div>
+    <div>大阪歴史まとめ バージョン v1.1</div>
   </div>
 </footer>
 <div id="tbMarkerBar" hidden></div>
@@ -1741,7 +1741,7 @@ async function tbEnsureLoaded(){
   const body=document.getElementById("textbookBody");
   body.textContent="教科書を読み込んでいます…";
   try{
-    const res=await fetch("textbook.html?v=1.0");
+    const res=await fetch("textbook.html?v=1.1");
     if(!res.ok)throw new Error("HTTP "+res.status);
     body.innerHTML=await res.text(); // 自サイトの静的コンテンツのみ
     tbLoaded=true;

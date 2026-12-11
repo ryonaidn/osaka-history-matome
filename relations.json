@@ -3442,6 +3442,2077 @@
      "spouse": null
     }
    ]
+  },
+  {
+   "id": "oda",
+   "title": "織田家系図",
+   "name": "織田家",
+   "era": "戦国〜安土桃山",
+   "crest": "織田木瓜",
+   "note": "信長と大坂（石山本願寺・三好・荒木村重）との関係を中心に、浅井家への嫁入りと豊臣政権へのつながりも含めた。初期系譜には諸説あり。",
+   "people": [
+    {
+     "id": "oda_nobuhide",
+     "name": "織田信秀",
+     "gen": 0,
+     "col": 0,
+     "relation": "父",
+     "years": "1510〜1551",
+     "note": "尾張の戦国大名。信長の父で、那古野城を拠点に勢力を広げた",
+     "parents": [],
+     "spouse": "oda_dota"
+    },
+    {
+     "id": "oda_dota",
+     "name": "土田御前",
+     "gen": 0,
+     "col": 1,
+     "relation": "母",
+     "years": "生没年不詳",
+     "note": "信長の母。土田氏の出と伝わる",
+     "parents": [],
+     "spouse": "oda_nobuhide"
+    },
+    {
+     "id": "oda_nobunaga",
+     "name": "織田信長",
+     "gen": 1,
+     "col": 0,
+     "relation": "当主",
+     "years": "1534〜1582",
+     "note": "1568年に上洛し、1570〜1580年の石山合戦で本願寺と戦った。1582年に本能寺で没",
+     "parents": [
+      "oda_nobuhide",
+      "oda_dota"
+     ],
+     "spouse": "oda_nohime"
+    },
+    {
+     "id": "oda_nohime",
+     "name": "濃姫（帰蝶）",
+     "gen": 1,
+     "col": 1,
+     "relation": "正室",
+     "years": "生没年不詳",
+     "note": "斎藤道三の娘と伝わる信長の正室。生涯には不明な点が多い",
+     "parents": [],
+     "spouse": "oda_nobunaga"
+    },
+    {
+     "id": "oda_oichi",
+     "name": "お市の方",
+     "gen": 1,
+     "col": 3,
+     "relation": "妹",
+     "years": "1547〜1583",
+     "note": "信長の妹。浅井長政に嫁ぎ、茶々・初・江の母となった",
+     "parents": [
+      "oda_nobuhide",
+      "oda_dota"
+     ],
+     "spouse": "oda_nagamasa"
+    },
+    {
+     "id": "oda_nagamasa",
+     "name": "浅井長政",
+     "gen": 1,
+     "col": 4,
+     "relation": "義弟",
+     "years": "1545〜1573",
+     "note": "近江の戦国大名。1570年に信長と敵対し、1573年に小谷城で自害",
+     "parents": [],
+     "spouse": "oda_oichi"
+    },
+    {
+     "id": "oda_nobutada",
+     "name": "織田信忠",
+     "gen": 2,
+     "col": 0,
+     "relation": "嫡男",
+     "years": "1557〜1582",
+     "note": "信長の嫡男。1582年に二条城で自害",
+     "parents": [
+      "oda_nobunaga"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "oda_nobukatsu",
+     "name": "織田信雄",
+     "gen": 2,
+     "col": 1,
+     "relation": "次男",
+     "years": "1558〜1630",
+     "note": "信長の次男。本能寺の変後に豊臣秀吉と対立し、後に臣従した",
+     "parents": [
+      "oda_nobunaga"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "oda_nobutaka",
+     "name": "織田信孝",
+     "gen": 2,
+     "col": 2,
+     "relation": "三男",
+     "years": "1558〜1583",
+     "note": "信長の三男。賤ヶ岳の戦いで柴田勝家と結び、敗れて自害",
+     "parents": [
+      "oda_nobunaga"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "oda_chacha",
+     "name": "茶々（淀殿）",
+     "gen": 2,
+     "col": 4,
+     "relation": "姪",
+     "years": "1569〜1615",
+     "note": "お市の長女。豊臣秀吉の側室となり秀頼を生んだ。1615年に大坂城で自害",
+     "parents": [
+      "oda_nagamasa",
+      "oda_oichi"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "oda_hatsu",
+     "name": "初（常高院）",
+     "gen": 2,
+     "col": 5,
+     "relation": "姪",
+     "years": "1570〜1633",
+     "note": "お市の次女。京極高次に嫁ぎ、大坂の陣では豊臣方との交渉役を務めた",
+     "parents": [
+      "oda_nagamasa",
+      "oda_oichi"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "oda_go",
+     "name": "江（崇源院）",
+     "gen": 2,
+     "col": 6,
+     "relation": "姪",
+     "years": "1573〜1626",
+     "note": "お市の三女。徳川秀忠の正室となり家光を生んだ",
+     "parents": [
+      "oda_nagamasa",
+      "oda_oichi"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "oda_hidenobu",
+     "name": "織田秀信",
+     "gen": 3,
+     "col": 0,
+     "relation": "孫",
+     "years": "1580〜1605",
+     "note": "信忠の子。岐阜城主となり関ヶ原の戦いで西軍に属して敗れた",
+     "parents": [
+      "oda_nobutada"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "oda_mitsuhide",
+     "name": "明智光秀",
+     "gen": 1,
+     "col": 6,
+     "relation": "重臣",
+     "years": "1528〜1582",
+     "note": "信長の重臣。1582年に本能寺で信長を襲い、山崎の戦いで敗死",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_hideyoshi",
+     "name": "羽柴秀吉",
+     "gen": 1,
+     "col": 7,
+     "relation": "重臣",
+     "years": "1537〜1598",
+     "note": "信長の重臣から天下人へ。1583年に大坂城を築いた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_katsuie",
+     "name": "柴田勝家",
+     "gen": 1,
+     "col": 8,
+     "relation": "重臣",
+     "years": "1522〜1583",
+     "note": "信長の重臣。1583年の賤ヶ岳の戦いで秀吉に敗れた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_kazumasu",
+     "name": "滝川一益",
+     "gen": 1,
+     "col": 9,
+     "relation": "重臣",
+     "years": "1525〜1586",
+     "note": "信長の重臣。関東方面を担当し、本能寺の変後に勢力を失った",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_nagahide",
+     "name": "丹羽長秀",
+     "gen": 1,
+     "col": 10,
+     "relation": "重臣",
+     "years": "1535〜1585",
+     "note": "信長の重臣。大坂・堺方面の統治にも関わったとされる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_murashige",
+     "name": "荒木村重",
+     "gen": 1,
+     "col": 11,
+     "relation": "摂津の武将",
+     "years": "1535〜1586",
+     "note": "摂津の武将。1578年に信長に叛き有岡城に籠城、後に逃亡した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_kennyo",
+     "name": "本願寺顕如",
+     "gen": 1,
+     "col": 12,
+     "relation": "石山本願寺法主",
+     "years": "1543〜1592",
+     "note": "石山本願寺の法主。1570〜1580年に信長と戦い、講和して大坂を退いた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_hisahide",
+     "name": "松永久秀",
+     "gen": 0,
+     "col": 4,
+     "relation": "大和の武将",
+     "years": "1510〜1577",
+     "note": "三好家の重臣から大和の実力者へ。1577年に信長に攻められ自害",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_nagayoshi",
+     "name": "三好長慶",
+     "gen": 0,
+     "col": 5,
+     "relation": "畿内の実力者",
+     "years": "1522〜1564",
+     "note": "畿内を支配した戦国大名。信長上洛以前の大坂・摂津の政治を形づくった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_saito",
+     "name": "斎藤道三",
+     "gen": 0,
+     "col": 7,
+     "relation": "義父",
+     "years": "1494〜1556",
+     "note": "美濃の戦国大名で濃姫の父と伝わる。1556年に子の義龍に敗れて戦死",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "oda_yoshitatsu",
+     "name": "斎藤義龍",
+     "gen": 1,
+     "col": 13,
+     "relation": "義兄",
+     "years": "1527〜1561",
+     "note": "道三の子。美濃を継ぎ信長と対立した",
+     "parents": [
+      "oda_saito"
+     ],
+     "spouse": null
+    }
+   ]
+  },
+  {
+   "id": "ishida-katagiri",
+   "title": "石田・片桐家系図",
+   "name": "石田家・片桐家",
+   "era": "安土桃山〜江戸初期",
+   "crest": "大一大万大吉",
+   "note": "豊臣政権の奉行衆と、大坂の陣で豊臣方・徳川方に分かれた家臣団の関係図。血縁だけでなく政権内のつながりも含む。",
+   "people": [
+    {
+     "id": "ish_masatsugu",
+     "name": "石田正継",
+     "gen": 0,
+     "col": 0,
+     "relation": "父",
+     "years": "生没年不詳",
+     "note": "石田三成の父。近江石田村の土豪と伝わる",
+     "parents": [],
+     "spouse": "ish_mother"
+    },
+    {
+     "id": "ish_mother",
+     "name": "三成の母",
+     "gen": 0,
+     "col": 1,
+     "relation": "母",
+     "years": "生没年不詳",
+     "note": "三成の母。佐和山落城時に没したと伝わる",
+     "parents": [],
+     "spouse": "ish_masatsugu"
+    },
+    {
+     "id": "ish_mitsunari",
+     "name": "石田三成",
+     "gen": 1,
+     "col": 0,
+     "relation": "五奉行",
+     "years": "1560〜1600",
+     "note": "豊臣政権の五奉行。1600年の関ヶ原の戦いで西軍を率い敗死",
+     "parents": [
+      "ish_masatsugu",
+      "ish_mother"
+     ],
+     "spouse": "ish_kogetsu"
+    },
+    {
+     "id": "ish_kogetsu",
+     "name": "皎月院",
+     "gen": 1,
+     "col": 1,
+     "relation": "正室",
+     "years": "生没年不詳",
+     "note": "三成の正室と伝わる",
+     "parents": [],
+     "spouse": "ish_mitsunari"
+    },
+    {
+     "id": "ish_shigeie",
+     "name": "石田重家",
+     "gen": 1,
+     "col": 3,
+     "relation": "兄",
+     "years": "生没年不詳",
+     "note": "三成の兄。佐和山城の守備にあたった",
+     "parents": [
+      "ish_masatsugu",
+      "ish_mother"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "ish_shigenari",
+     "name": "石田重成",
+     "gen": 2,
+     "col": 0,
+     "relation": "長男",
+     "years": "生没年不詳",
+     "note": "三成の長男。関ヶ原後に捕らえられたと伝わる",
+     "parents": [
+      "ish_mitsunari",
+      "ish_kogetsu"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "kat_katsumoto",
+     "name": "片桐且元",
+     "gen": 1,
+     "col": 5,
+     "relation": "豊臣家臣",
+     "years": "1556〜1615",
+     "note": "豊臣家の重臣。大坂の陣前に大坂城を出て徳川方に付き、交渉役を務めた",
+     "parents": [],
+     "spouse": "kat_wife"
+    },
+    {
+     "id": "kat_wife",
+     "name": "且元の妻",
+     "gen": 1,
+     "col": 6,
+     "relation": "妻",
+     "years": "生没年不詳",
+     "note": "片桐且元の妻",
+     "parents": [],
+     "spouse": "kat_katsumoto"
+    },
+    {
+     "id": "kat_sadataka",
+     "name": "片桐貞隆",
+     "gen": 2,
+     "col": 5,
+     "relation": "子",
+     "years": "1605〜1673",
+     "note": "且元の子。大和小泉藩主となり片桐家を存続させた",
+     "parents": [
+      "kat_katsumoto",
+      "kat_wife"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "ish_masamori",
+     "name": "増田長盛",
+     "gen": 1,
+     "col": 8,
+     "relation": "五奉行",
+     "years": "1545〜1615",
+     "note": "豊臣政権の五奉行。大坂の陣では豊臣方に付き、戦後に自害した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_masaie",
+     "name": "長束正家",
+     "gen": 1,
+     "col": 9,
+     "relation": "五奉行",
+     "years": "1562〜1600",
+     "note": "豊臣政権の五奉行。関ヶ原の戦いで西軍に属し敗死",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_geni",
+     "name": "前田玄以",
+     "gen": 1,
+     "col": 10,
+     "relation": "五奉行",
+     "years": "1539〜1602",
+     "note": "豊臣政権の五奉行。京都所司代を務めた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_nagamasa",
+     "name": "浅野長政",
+     "gen": 1,
+     "col": 11,
+     "relation": "五奉行",
+     "years": "1547〜1611",
+     "note": "豊臣政権の五奉行。関ヶ原では東軍に属した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_yoshitsugu",
+     "name": "大谷吉継",
+     "gen": 1,
+     "col": 12,
+     "relation": "盟友",
+     "years": "1559〜1600",
+     "note": "三成の盟友と伝わる武将。関ヶ原で西軍に属し戦死",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_sakon",
+     "name": "島左近",
+     "gen": 2,
+     "col": 2,
+     "relation": "重臣",
+     "years": "1540〜1600",
+     "note": "三成の重臣と伝わる武将。関ヶ原で奮戦し戦死したとされる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_hideie",
+     "name": "宇喜多秀家",
+     "gen": 1,
+     "col": 13,
+     "relation": "五大老",
+     "years": "1573〜1655",
+     "note": "豊臣政権の五大老。関ヶ原で西軍に属し、八丈島へ流された",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_yukinaga",
+     "name": "小西行長",
+     "gen": 1,
+     "col": 14,
+     "relation": "キリシタン大名",
+     "years": "1555〜1600",
+     "note": "堺の商人出身の武将。関ヶ原で西軍に属し処刑された",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_kiyomasa",
+     "name": "加藤清正",
+     "gen": 1,
+     "col": 15,
+     "relation": "武断派",
+     "years": "1562〜1611",
+     "note": "豊臣政権の武将。関ヶ原では東軍に属し、熊本藩主となった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_masanori",
+     "name": "福島正則",
+     "gen": 1,
+     "col": 16,
+     "relation": "武断派",
+     "years": "1561〜1624",
+     "note": "豊臣政権の武将。関ヶ原では東軍に属し、広島藩主となった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_nagamasa2",
+     "name": "黒田長政",
+     "gen": 1,
+     "col": 17,
+     "relation": "東軍の武将",
+     "years": "1568〜1623",
+     "note": "関ヶ原で東軍に属し福岡藩主となった。父は黒田孝高（官兵衛）",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_takatora",
+     "name": "藤堂高虎",
+     "gen": 1,
+     "col": 18,
+     "relation": "築城の名手",
+     "years": "1556〜1630",
+     "note": "豊臣・徳川に仕えた築城の名手。大坂城の縄張りにも関わったとされる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_ieyasu",
+     "name": "徳川家康",
+     "gen": 0,
+     "col": 8,
+     "relation": "五大老筆頭",
+     "years": "1543〜1616",
+     "note": "豊臣政権の五大老筆頭。1600年に関ヶ原で勝利し、1615年に大坂の陣で豊臣家を滅ぼした",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_yodo",
+     "name": "淀殿",
+     "gen": 0,
+     "col": 9,
+     "relation": "秀頼の母",
+     "years": "1569〜1615",
+     "note": "豊臣秀頼の母。大坂城の豊臣政権の中心にいた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "ish_hideyori",
+     "name": "豊臣秀頼",
+     "gen": 1,
+     "col": 19,
+     "relation": "豊臣家当主",
+     "years": "1593〜1615",
+     "note": "秀吉と淀殿の子。1615年の大坂夏の陣で自害",
+     "parents": [
+      "ish_yodo"
+     ],
+     "spouse": null
+    }
+   ]
+  },
+  {
+   "id": "yodo-asai",
+   "title": "淀殿周辺・浅井家系図",
+   "name": "浅井家・淀殿周辺",
+   "era": "戦国〜江戸初期",
+   "crest": "三つ盛亀甲花菱",
+   "note": "浅井長政とお市の三姉妹を中心に、豊臣・京極・徳川へ嫁いだ先と、大坂城の淀殿周辺の人々を含めた。",
+   "people": [
+    {
+     "id": "asa_ryosei",
+     "name": "浅井亮政",
+     "gen": 0,
+     "col": 0,
+     "relation": "祖父",
+     "years": "1491〜1542",
+     "note": "浅井家の当主。北近江に勢力を築いた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "asa_hisamasa",
+     "name": "浅井久政",
+     "gen": 1,
+     "col": 0,
+     "relation": "父",
+     "years": "1526〜1573",
+     "note": "長政の父。小谷城落城時に自害",
+     "parents": [
+      "asa_ryosei"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "asa_nagamasa",
+     "name": "浅井長政",
+     "gen": 2,
+     "col": 0,
+     "relation": "当主",
+     "years": "1545〜1573",
+     "note": "北近江の戦国大名。1567年頃にお市と結婚し、1573年に小谷城で自害",
+     "parents": [
+      "asa_hisamasa"
+     ],
+     "spouse": "asa_oichi"
+    },
+    {
+     "id": "asa_oichi",
+     "name": "お市の方",
+     "gen": 2,
+     "col": 1,
+     "relation": "正室",
+     "years": "1547〜1583",
+     "note": "織田信長の妹。長政没後に柴田勝家に嫁ぎ、1583年に北ノ庄城で自害",
+     "parents": [],
+     "spouse": "asa_nagamasa"
+    },
+    {
+     "id": "asa_chacha",
+     "name": "茶々（淀殿）",
+     "gen": 3,
+     "col": 0,
+     "relation": "長女",
+     "years": "1569〜1615",
+     "note": "長政とお市の長女。豊臣秀吉の側室となり秀頼を生んだ",
+     "parents": [
+      "asa_nagamasa",
+      "asa_oichi"
+     ],
+     "spouse": "asa_hideyoshi"
+    },
+    {
+     "id": "asa_hideyoshi",
+     "name": "豊臣秀吉",
+     "gen": 3,
+     "col": 1,
+     "relation": "夫",
+     "years": "1537〜1598",
+     "note": "天下人。1583年に大坂城を築き、茶々との間に秀頼をもうけた",
+     "parents": [],
+     "spouse": "asa_chacha"
+    },
+    {
+     "id": "asa_hatsu",
+     "name": "初（常高院）",
+     "gen": 3,
+     "col": 3,
+     "relation": "次女",
+     "years": "1570〜1633",
+     "note": "長政とお市の次女。京極高次に嫁ぎ、大坂の陣の交渉役を務めた",
+     "parents": [
+      "asa_nagamasa",
+      "asa_oichi"
+     ],
+     "spouse": "asa_takatsugu"
+    },
+    {
+     "id": "asa_takatsugu",
+     "name": "京極高次",
+     "gen": 3,
+     "col": 4,
+     "relation": "夫",
+     "years": "1563〜1609",
+     "note": "近江の武将。関ヶ原では東軍に属し大津城を守った",
+     "parents": [],
+     "spouse": "asa_hatsu"
+    },
+    {
+     "id": "asa_go",
+     "name": "江（崇源院）",
+     "gen": 3,
+     "col": 6,
+     "relation": "三女",
+     "years": "1573〜1626",
+     "note": "長政とお市の三女。徳川秀忠の正室となり家光を生んだ",
+     "parents": [
+      "asa_nagamasa",
+      "asa_oichi"
+     ],
+     "spouse": "asa_hidetada"
+    },
+    {
+     "id": "asa_hidetada",
+     "name": "徳川秀忠",
+     "gen": 3,
+     "col": 7,
+     "relation": "夫",
+     "years": "1579〜1632",
+     "note": "徳川幕府2代将軍。大坂の陣に出陣した",
+     "parents": [],
+     "spouse": "asa_go"
+    },
+    {
+     "id": "asa_hideyori",
+     "name": "豊臣秀頼",
+     "gen": 4,
+     "col": 0,
+     "relation": "子",
+     "years": "1593〜1615",
+     "note": "秀吉と淀殿の子。1615年の大坂夏の陣で母とともに自害",
+     "parents": [
+      "asa_hideyoshi",
+      "asa_chacha"
+     ],
+     "spouse": "asa_senhime"
+    },
+    {
+     "id": "asa_senhime",
+     "name": "千姫",
+     "gen": 4,
+     "col": 1,
+     "relation": "正室",
+     "years": "1597〜1666",
+     "note": "徳川秀忠と江の長女。秀頼に嫁ぎ、大坂落城後に救出された",
+     "parents": [
+      "asa_hidetada",
+      "asa_go"
+     ],
+     "spouse": "asa_hideyori"
+    },
+    {
+     "id": "asa_kunimatsu",
+     "name": "国松",
+     "gen": 5,
+     "col": 0,
+     "relation": "子",
+     "years": "1608〜1615",
+     "note": "秀頼の子と伝わる。大坂落城後に捕らえられ処刑された",
+     "parents": [
+      "asa_hideyori"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "asa_iemitsu",
+     "name": "徳川家光",
+     "gen": 4,
+     "col": 6,
+     "relation": "甥",
+     "years": "1604〜1651",
+     "note": "秀忠と江の子で3代将軍。淀殿の甥にあたる",
+     "parents": [
+      "asa_hidetada",
+      "asa_go"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "asa_akao",
+     "name": "赤尾清綱",
+     "gen": 1,
+     "col": 4,
+     "relation": "重臣",
+     "years": "1514〜1573",
+     "note": "浅井家の重臣「海赤雨三将」の一人。小谷城落城時に戦死",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "asa_isono",
+     "name": "磯野員昌",
+     "gen": 1,
+     "col": 5,
+     "relation": "重臣",
+     "years": "1534〜1583",
+     "note": "浅井家の重臣。姉川の戦いで活躍し、後に織田方に属した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "asa_amemori",
+     "name": "雨森清貞",
+     "gen": 1,
+     "col": 6,
+     "relation": "重臣",
+     "years": "生没年不詳",
+     "note": "浅井家の重臣「海赤雨三将」の一人と伝わる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "asa_endo",
+     "name": "遠藤直経",
+     "gen": 1,
+     "col": 7,
+     "relation": "重臣",
+     "years": "生没年不詳",
+     "note": "浅井家の重臣。姉川の戦いで戦死したと伝わる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "asa_okura",
+     "name": "大蔵卿局",
+     "gen": 3,
+     "col": 9,
+     "relation": "淀殿の侍女",
+     "years": "生没年不詳",
+     "note": "淀殿に仕えた侍女。大坂城内の豊臣政権を支えた女性の一人",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "asa_katsuie",
+     "name": "柴田勝家",
+     "gen": 2,
+     "col": 4,
+     "relation": "お市の再婚相手",
+     "years": "1522〜1583",
+     "note": "織田家の重臣。お市と再婚し、1583年に賤ヶ岳で敗れて自害",
+     "parents": [],
+     "spouse": null
+    }
+   ]
+  },
+  {
+   "id": "sakai-merchants",
+   "title": "堺商人・茶人関係図",
+   "name": "堺商人",
+   "era": "戦国〜江戸初期",
+   "crest": "堺衆",
+   "note": "堺の豪商・茶人と、茶の湯・南蛮貿易・鉄砲生産を通じたつながりを示す関係図。血縁ではなく都市のネットワークとして読む。",
+   "people": [
+    {
+     "id": "sak_shouou",
+     "name": "武野紹鴎",
+     "gen": 0,
+     "col": 0,
+     "relation": "茶人",
+     "years": "1502〜1555",
+     "note": "堺の茶人。侘び茶の先駆者で千利休の師と伝わる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_rikyu",
+     "name": "千利休",
+     "gen": 1,
+     "col": 0,
+     "relation": "茶人",
+     "years": "1522〜1591",
+     "note": "堺出身の茶人。豊臣秀吉の茶頭となり、1591年に切腹を命じられた",
+     "parents": [
+      "sak_shouou"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "sak_sokyu",
+     "name": "今井宗久",
+     "gen": 1,
+     "col": 2,
+     "relation": "豪商・茶人",
+     "years": "1520〜1593",
+     "note": "堺の豪商で茶人。織田信長・豊臣秀吉に仕え、堺の自治にも関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_sogyu",
+     "name": "津田宗及",
+     "gen": 1,
+     "col": 3,
+     "relation": "豪商・茶人",
+     "years": "生年不詳〜1591",
+     "note": "堺の豪商で茶人。利休・宗久と並ぶ「天下三宗匠」の一人",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_dochan",
+     "name": "北向道陳",
+     "gen": 0,
+     "col": 3,
+     "relation": "茶人",
+     "years": "1504〜1562",
+     "note": "堺の茶人。武野紹鴎らとともに堺の茶の湯文化を育てた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_ryusa",
+     "name": "小西隆佐",
+     "gen": 0,
+     "col": 5,
+     "relation": "豪商",
+     "years": "生没年不詳",
+     "note": "堺の薬種商で小西行長の父。キリシタンとして知られる",
+     "parents": [],
+     "spouse": "sak_ryusa_wife"
+    },
+    {
+     "id": "sak_ryusa_wife",
+     "name": "隆佐の妻",
+     "gen": 0,
+     "col": 6,
+     "relation": "妻",
+     "years": "生没年不詳",
+     "note": "小西隆佐の妻で、行長の母と伝わる",
+     "parents": [],
+     "spouse": "sak_ryusa"
+    },
+    {
+     "id": "sak_yukinaga",
+     "name": "小西行長",
+     "gen": 1,
+     "col": 5,
+     "relation": "武将",
+     "years": "1555〜1600",
+     "note": "堺商人の子から武将へ。豊臣政権で外交・貿易を担い、関ヶ原で敗死",
+     "parents": [
+      "sak_ryusa",
+      "sak_ryusa_wife"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "sak_sukezaemon",
+     "name": "呂宋助左衛門",
+     "gen": 1,
+     "col": 7,
+     "relation": "貿易商",
+     "years": "生没年不詳",
+     "note": "堺の貿易商。呂宋（フィリピン）との交易で知られ、壺の逸話が伝わる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_suezumi",
+     "name": "末吉孫左衛門",
+     "gen": 1,
+     "col": 8,
+     "relation": "貿易商",
+     "years": "1570〜1617",
+     "note": "大坂・平野の豪商。朱印船貿易で活躍し、平野郷の発展にも関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_hibiya",
+     "name": "日比屋了珪",
+     "gen": 1,
+     "col": 9,
+     "relation": "豪商",
+     "years": "生没年不詳",
+     "note": "堺の豪商でキリシタン。南蛮貿易とキリスト教の広がりに関わったと伝わる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_soshitsu",
+     "name": "島井宗室",
+     "gen": 1,
+     "col": 10,
+     "relation": "博多の豪商",
+     "years": "1539〜1615",
+     "note": "博多の豪商で茶人。堺・博多を結ぶ貿易と茶の湯のネットワークを示す",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_sotan",
+     "name": "神屋宗湛",
+     "gen": 1,
+     "col": 11,
+     "relation": "博多の豪商",
+     "years": "1551〜1635",
+     "note": "博多の豪商で茶人。豊臣秀吉の朝鮮出兵にも関わった記録を残した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_hideyoshi",
+     "name": "豊臣秀吉",
+     "gen": 0,
+     "col": 9,
+     "relation": "天下人",
+     "years": "1537〜1598",
+     "note": "堺を直轄し、茶の湯と貿易を通じて商人を政権に取り込んだ",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_nobunaga",
+     "name": "織田信長",
+     "gen": 0,
+     "col": 10,
+     "relation": "戦国大名",
+     "years": "1534〜1582",
+     "note": "1568年以降に堺へ矢銭を課し、自治都市堺を支配下に置いた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_egoshu",
+     "name": "会合衆（堺衆）",
+     "gen": 2,
+     "col": 0,
+     "relation": "自治組織",
+     "years": "15〜16世紀",
+     "note": "堺の自治を担った豪商たちの合議体。環濠都市の政治を動かした",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_teppo",
+     "name": "堺の鉄砲鍛冶衆",
+     "gen": 2,
+     "col": 3,
+     "relation": "職人集団",
+     "years": "16世紀〜",
+     "note": "1543年の鉄砲伝来後に堺で発達した鉄砲生産の担い手。後の刃物産業へ技術が継がれた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_nanban",
+     "name": "南蛮貿易商人",
+     "gen": 2,
+     "col": 6,
+     "relation": "貿易商",
+     "years": "16世紀",
+     "note": "ポルトガル船との貿易を担った堺・大坂の商人たち。生糸・鉄砲・硝石などが取引された",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "sak_shoaan",
+     "name": "千少庵",
+     "gen": 2,
+     "col": 1,
+     "relation": "利休の子",
+     "years": "1546〜1614",
+     "note": "千利休の子。利休切腹後に千家を再興し、茶道の家元制度の基礎を作った",
+     "parents": [
+      "sak_rikyu"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "sak_sotan2",
+     "name": "千宗旦",
+     "gen": 3,
+     "col": 1,
+     "relation": "少庵の子",
+     "years": "1578〜1658",
+     "note": "千少庵の子。三千家の祖とされ、侘び茶を継承した",
+     "parents": [
+      "sak_shoaan"
+     ],
+     "spouse": null
+    }
+   ]
+  },
+  {
+   "id": "chikamatsu-bunraku",
+   "title": "近松・文楽関係図",
+   "name": "近松・文楽関係者",
+   "era": "江戸時代",
+   "crest": "竹本座",
+   "note": "近松門左衛門と竹本義太夫を中心に、大坂の人形浄瑠璃・文楽の作者・太夫・人形遣いのつながりを示す関係図。",
+   "people": [
+    {
+     "id": "bun_chikamatsu",
+     "name": "近松門左衛門",
+     "gen": 1,
+     "col": 0,
+     "relation": "作者",
+     "years": "1653〜1725",
+     "note": "大坂で活躍した浄瑠璃・歌舞伎作者。『曽根崎心中』（1703）など世話物を確立した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_father",
+     "name": "杉森信義",
+     "gen": 0,
+     "col": 0,
+     "relation": "父",
+     "years": "生没年不詳",
+     "note": "近松の父と伝わる越前の武士",
+     "parents": [],
+     "spouse": "bun_mother"
+    },
+    {
+     "id": "bun_mother",
+     "name": "近松の母",
+     "gen": 0,
+     "col": 1,
+     "relation": "母",
+     "years": "生没年不詳",
+     "note": "近松の母",
+     "parents": [],
+     "spouse": "bun_father"
+    },
+    {
+     "id": "bun_ippo",
+     "name": "岡本一抱",
+     "gen": 1,
+     "col": 2,
+     "relation": "弟",
+     "years": "生没年不詳",
+     "note": "近松の弟と伝わる儒者・医者",
+     "parents": [
+      "bun_father",
+      "bun_mother"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "bun_gidayu",
+     "name": "竹本義太夫",
+     "gen": 1,
+     "col": 4,
+     "relation": "太夫",
+     "years": "1651〜1714",
+     "note": "竹本座を創設した浄瑠璃太夫。近松と組んで人形浄瑠璃の黄金期を作った",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_takeda",
+     "name": "竹田出雲",
+     "gen": 1,
+     "col": 6,
+     "relation": "座元・作者",
+     "years": "生没年不詳〜1747",
+     "note": "竹本座の座元で作者。『菅原伝授手習鑑』などの合作に関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_namiki",
+     "name": "並木宗輔",
+     "gen": 1,
+     "col": 7,
+     "relation": "作者",
+     "years": "1695〜1751",
+     "note": "浄瑠璃作者。竹田出雲らと合作し、時代物の名作を生んだ",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_miyoshi",
+     "name": "三好松洛",
+     "gen": 1,
+     "col": 8,
+     "relation": "作者",
+     "years": "生没年不詳",
+     "note": "浄瑠璃作者。『菅原伝授手習鑑』などの合作者の一人",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_hanji",
+     "name": "近松半二",
+     "gen": 2,
+     "col": 0,
+     "relation": "作者",
+     "years": "1725〜1783",
+     "note": "近松門左衛門の名を継いだ浄瑠璃作者。『本朝廿四孝』などに関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_suke",
+     "name": "菅専助",
+     "gen": 2,
+     "col": 2,
+     "relation": "作者",
+     "years": "生没年不詳",
+     "note": "浄瑠璃作者。近松半二らと合作した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_fue",
+     "name": "若竹笛躬",
+     "gen": 2,
+     "col": 3,
+     "relation": "作者",
+     "years": "生没年不詳",
+     "note": "浄瑠璃作者。江戸後期の文楽作品に関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_bunrakuken",
+     "name": "植村文楽軒",
+     "gen": 2,
+     "col": 5,
+     "relation": "座元",
+     "years": "1737〜1810",
+     "note": "文楽座の祖とされる座元。「文楽」の名の由来となった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_hachirobei",
+     "name": "辰松八郎兵衛",
+     "gen": 1,
+     "col": 10,
+     "relation": "人形遣い",
+     "years": "生没年不詳",
+     "note": "三人遣いの人形操法を確立したと伝わる人形遣い",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_bunsaburo",
+     "name": "吉田文三郎",
+     "gen": 2,
+     "col": 7,
+     "relation": "人形遣い",
+     "years": "生没年不詳",
+     "note": "江戸後期の人形遣い。吉田家の人形遣いの系譜を伝える",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_monjuro",
+     "name": "桐竹紋十郎",
+     "gen": 2,
+     "col": 8,
+     "relation": "人形遣い",
+     "years": "生没年不詳",
+     "note": "人形遣い。桐竹家の系譜を伝える",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_tsuna",
+     "name": "竹本綱太夫",
+     "gen": 2,
+     "col": 10,
+     "relation": "太夫",
+     "years": "生没年不詳",
+     "note": "竹本座の太夫。義太夫節の継承者",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_seiroku",
+     "name": "鶴澤清六",
+     "gen": 2,
+     "col": 11,
+     "relation": "三味線",
+     "years": "生没年不詳",
+     "note": "浄瑠璃三味線の名手と伝わる。鶴澤家の系譜を伝える",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_takemotoza",
+     "name": "竹本座",
+     "gen": 3,
+     "col": 0,
+     "relation": "劇場",
+     "years": "1684年創設",
+     "note": "竹本義太夫が大坂・道頓堀に開いた人形浄瑠璃の劇場",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_toyotakeza",
+     "name": "豊竹座",
+     "gen": 3,
+     "col": 3,
+     "relation": "劇場",
+     "years": "1703年創設",
+     "note": "竹本座と並ぶ大坂の人形浄瑠璃劇場。近松作品も上演された",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_bunrakuza",
+     "name": "文楽座",
+     "gen": 3,
+     "col": 6,
+     "relation": "劇場",
+     "years": "19世紀〜",
+     "note": "植村文楽軒に始まる座。人形浄瑠璃が「文楽」と呼ばれる由来となった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "bun_sonezaki",
+     "name": "『曽根崎心中』",
+     "gen": 3,
+     "col": 9,
+     "relation": "作品",
+     "years": "1703年初演",
+     "note": "近松の世話浄瑠璃。お初と徳兵衛の心中事件を題材に大坂で大当たりした",
+     "parents": [],
+     "spouse": null
+    }
+   ]
+  },
+  {
+   "id": "modern-osaka-business",
+   "title": "近代大阪実業家関係図",
+   "name": "近代大阪実業家",
+   "era": "幕末〜昭和",
+   "crest": "大大阪",
+   "note": "五代友厚から松下幸之助まで、大阪の近代産業・金融・商業を担った実業家と、都市計画の関一を含む関係図。血縁ではなく産業ネットワークとして読む。",
+   "people": [
+    {
+     "id": "mod_godai",
+     "name": "五代友厚",
+     "gen": 0,
+     "col": 0,
+     "relation": "実業家",
+     "years": "1836〜1885",
+     "note": "薩摩出身で大阪の近代化を推進。大阪商法会議所（現・大阪商工会議所）の設立に関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_hirose",
+     "name": "広瀬宰平",
+     "gen": 0,
+     "col": 2,
+     "relation": "住友の支配人",
+     "years": "1828〜1914",
+     "note": "住友家の支配人。別子銅山の近代化と住友財閥の基礎を作った",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_sumitomo",
+     "name": "住友友純（春翠）",
+     "gen": 1,
+     "col": 2,
+     "relation": "住友家当主",
+     "years": "1865〜1926",
+     "note": "住友家15代当主。大阪の文化・教育事業にも貢献した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_fujita",
+     "name": "藤田伝三郎",
+     "gen": 0,
+     "col": 4,
+     "relation": "実業家",
+     "years": "1841〜1912",
+     "note": "藤田組を率いた実業家。鉱山・鉄道・紡績など大阪の近代産業に関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_okura",
+     "name": "大倉喜八郎",
+     "gen": 0,
+     "col": 5,
+     "relation": "実業家",
+     "years": "1837〜1928",
+     "note": "大倉財閥の創業者。貿易・建設・ホテル事業で知られる",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_shibusawa",
+     "name": "渋沢栄一",
+     "gen": 0,
+     "col": 6,
+     "relation": "実業家",
+     "years": "1840〜1931",
+     "note": "第一国立銀行などを設立。大阪の紡績・金融にも関わった近代日本の実業家",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_matsumoto",
+     "name": "松本重太郎",
+     "gen": 0,
+     "col": 7,
+     "relation": "実業家",
+     "years": "1844〜1913",
+     "note": "第百三十銀行や大阪紡績に関わった大阪の実業家",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_tanaka",
+     "name": "田中市兵衛",
+     "gen": 0,
+     "col": 8,
+     "relation": "実業家",
+     "years": "1838〜1910",
+     "note": "大阪商船や紡績事業に関わった大阪の実業家",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_toyama",
+     "name": "外山脩造",
+     "gen": 0,
+     "col": 9,
+     "relation": "銀行家",
+     "years": "1842〜1916",
+     "note": "阪神電気鉄道や日本銀行大阪支店に関わった銀行家・実業家",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_doi",
+     "name": "土居通夫",
+     "gen": 0,
+     "col": 10,
+     "relation": "実業家",
+     "years": "1837〜1917",
+     "note": "大阪商法会議所会頭などを務めた大阪経済界の指導者",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_ito",
+     "name": "伊藤忠兵衛",
+     "gen": 0,
+     "col": 11,
+     "relation": "商人",
+     "years": "1842〜1903",
+     "note": "伊藤忠商事の創業者。近江商人から繊維貿易で大阪に拠点を築いた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_yamaguchi",
+     "name": "山口玄洞",
+     "gen": 1,
+     "col": 0,
+     "relation": "銀行家",
+     "years": "1863〜1937",
+     "note": "山口銀行の創業者。大阪の金融と文化事業に貢献した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_nomura",
+     "name": "野村徳七",
+     "gen": 1,
+     "col": 3,
+     "relation": "証券・銀行",
+     "years": "1878〜1945",
+     "note": "野村證券・野村銀行の創業者。大阪から金融事業を広げた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_kobayashi",
+     "name": "小林一三",
+     "gen": 1,
+     "col": 4,
+     "relation": "阪急創業者",
+     "years": "1873〜1957",
+     "note": "阪急電鉄・宝塚・東宝を創業。沿線開発と都市型レジャーのモデルを作った",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_torii",
+     "name": "鳥井信治郎",
+     "gen": 1,
+     "col": 6,
+     "relation": "サントリー創業者",
+     "years": "1879〜1962",
+     "note": "大阪で鳥井商店（後のサントリー）を創業。国産ウイスキー事業を切り開いた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_matsushita",
+     "name": "松下幸之助",
+     "gen": 1,
+     "col": 8,
+     "relation": "パナソニック創業者",
+     "years": "1894〜1984",
+     "note": "大阪で松下電気器具製作所を創業。家電産業を大きく育てた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_iue",
+     "name": "井植歳男",
+     "gen": 2,
+     "col": 8,
+     "relation": "三洋電機創業者",
+     "years": "1902〜1969",
+     "note": "松下幸之助の義弟。三洋電機を創業し大阪の家電産業を担った",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_hayakawa",
+     "name": "早川徳次",
+     "gen": 1,
+     "col": 10,
+     "relation": "シャープ創業者",
+     "years": "1893〜1980",
+     "note": "東京で創業後、大阪へ移りシャープを育てた実業家",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_ando",
+     "name": "安藤百福",
+     "gen": 1,
+     "col": 11,
+     "relation": "日清食品創業者",
+     "years": "1910〜2007",
+     "note": "大阪で即席麺を発明し日清食品を創業。チキンラーメン（1958）を生んだ",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_ezaki",
+     "name": "江崎利一",
+     "gen": 1,
+     "col": 12,
+     "relation": "江崎グリコ創業者",
+     "years": "1882〜1980",
+     "note": "大阪で江崎グリコを創業。栄養菓子グリコを全国へ広げた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_seki",
+     "name": "関一",
+     "gen": 1,
+     "col": 14,
+     "relation": "大阪市長",
+     "years": "1873〜1935",
+     "note": "大阪市長として御堂筋・地下鉄・港湾整備など大大阪の都市計画を推進した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_iwai",
+     "name": "岩井勝次郎",
+     "gen": 1,
+     "col": 15,
+     "relation": "商社経営者",
+     "years": "1867〜1937",
+     "note": "岩井商店（後の双日系）を率いた大阪の貿易商",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_konoike",
+     "name": "鴻池善右衛門（10代）",
+     "gen": 0,
+     "col": 13,
+     "relation": "両替商",
+     "years": "生没年不詳",
+     "note": "鴻池家の当主。大坂両替商から近代銀行へ移る時代の家を率いた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "mod_osaka_shosen",
+     "name": "大阪商船・紡績業の担い手",
+     "gen": 2,
+     "col": 0,
+     "relation": "産業集団",
+     "years": "明治〜大正",
+     "note": "大阪商船や大阪紡績など、東洋のマンチェスターと呼ばれた大阪の産業を担った人々",
+     "parents": [],
+     "spouse": null
+    }
+   ]
+  },
+  {
+   "id": "miyoshi",
+   "title": "三好家系図",
+   "name": "三好家",
+   "era": "戦国",
+   "crest": "三好三つ巴",
+   "note": "畿内を支配した三好長慶を中心に、摂津・河内・大和への勢力拡大と松永久秀ら重臣との関係を含めた。",
+   "people": [
+    {
+     "id": "miy_yukimasa",
+     "name": "三好之長",
+     "gen": 0,
+     "col": 0,
+     "relation": "祖父",
+     "years": "1458〜1520",
+     "note": "三好家の当主。細川政元に仕え畿内で台頭した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_motanaga",
+     "name": "三好元長",
+     "gen": 1,
+     "col": 0,
+     "relation": "父",
+     "years": "1501〜1532",
+     "note": "長慶の父。堺で戦死し、長慶が家を継いだ",
+     "parents": [
+      "miy_yukimasa"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "miy_nagayoshi",
+     "name": "三好長慶",
+     "gen": 2,
+     "col": 0,
+     "relation": "当主",
+     "years": "1522〜1564",
+     "note": "畿内を支配した戦国大名。飯盛城を拠点に摂津・河内・大和へ勢力を広げた",
+     "parents": [
+      "miy_motanaga"
+     ],
+     "spouse": "miy_wife"
+    },
+    {
+     "id": "miy_wife",
+     "name": "長慶の妻",
+     "gen": 2,
+     "col": 1,
+     "relation": "妻",
+     "years": "生没年不詳",
+     "note": "三好長慶の妻",
+     "parents": [],
+     "spouse": "miy_nagayoshi"
+    },
+    {
+     "id": "miy_yoshikata",
+     "name": "三好義賢（実休）",
+     "gen": 2,
+     "col": 3,
+     "relation": "弟",
+     "years": "1527〜1562",
+     "note": "長慶の弟。阿波を治め、1562年に久米田の戦いで戦死",
+     "parents": [
+      "miy_motanaga"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "miy_fuyuyasu",
+     "name": "安宅冬康",
+     "gen": 2,
+     "col": 4,
+     "relation": "弟",
+     "years": "1528〜1564",
+     "note": "長慶の弟。淡路・摂津方面を担当し、1564年に自害に追い込まれた",
+     "parents": [
+      "miy_motanaga"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "miy_kazumasa",
+     "name": "十河一存",
+     "gen": 2,
+     "col": 5,
+     "relation": "弟",
+     "years": "1532〜1561",
+     "note": "長慶の弟。讃岐方面を担当した武将",
+     "parents": [
+      "miy_motanaga"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "miy_yoshioki",
+     "name": "三好義興",
+     "gen": 3,
+     "col": 0,
+     "relation": "嫡男",
+     "years": "1542〜1563",
+     "note": "長慶の嫡男。1563年に病没し、三好家の後継問題が生じた",
+     "parents": [
+      "miy_nagayoshi",
+      "miy_wife"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "miy_yoshitsugu",
+     "name": "三好義継",
+     "gen": 3,
+     "col": 3,
+     "relation": "養子",
+     "years": "1549〜1573",
+     "note": "義賢の子で長慶の養子。織田信長に攻められ1573年に自害",
+     "parents": [
+      "miy_yoshikata"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "miy_nagaharu",
+     "name": "三好長治",
+     "gen": 3,
+     "col": 4,
+     "relation": "甥",
+     "years": "1547〜1577",
+     "note": "義賢の子。阿波を治めたが長宗我部元親に攻められ自害",
+     "parents": [
+      "miy_yoshikata"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "miy_hisahide",
+     "name": "松永久秀",
+     "gen": 2,
+     "col": 7,
+     "relation": "重臣",
+     "years": "1510〜1577",
+     "note": "三好家の重臣から大和の実力者へ。1577年に織田信長に攻められ自害",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_nagayuki",
+     "name": "三好長逸",
+     "gen": 2,
+     "col": 8,
+     "relation": "三好三人衆",
+     "years": "生没年不詳",
+     "note": "三好三人衆の一人。長慶没後に畿内の実権を握ろうとした",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_soi",
+     "name": "三好宗渭",
+     "gen": 2,
+     "col": 9,
+     "relation": "三好三人衆",
+     "years": "生没年不詳",
+     "note": "三好三人衆の一人。松永久秀らと対立した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_masayasu",
+     "name": "岩成友通",
+     "gen": 2,
+     "col": 10,
+     "relation": "三好三人衆",
+     "years": "生没年不詳",
+     "note": "三好三人衆の一人。1569年に本圀寺の変で足利義昭を襲った",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_shinohara",
+     "name": "篠原長房",
+     "gen": 2,
+     "col": 11,
+     "relation": "重臣",
+     "years": "生没年不詳〜1573",
+     "note": "三好家の重臣。阿波方面を担当した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_harumoto",
+     "name": "細川晴元",
+     "gen": 1,
+     "col": 4,
+     "relation": "主君筋",
+     "years": "1514〜1563",
+     "note": "細川京兆家の当主。三好長慶と対立し畿内の主導権を失った",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_ujitsuna",
+     "name": "細川氏綱",
+     "gen": 1,
+     "col": 5,
+     "relation": "細川家",
+     "years": "1513〜1564",
+     "note": "細川京兆家を継いだ人物。三好長慶と結んだ",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_yoshiteru",
+     "name": "足利義輝",
+     "gen": 1,
+     "col": 6,
+     "relation": "室町将軍",
+     "years": "1536〜1565",
+     "note": "室町幕府13代将軍。1565年に三好三人衆らに襲われ殺害された",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_katsumasa",
+     "name": "池田勝正",
+     "gen": 2,
+     "col": 13,
+     "relation": "摂津の武将",
+     "years": "生没年不詳",
+     "note": "摂津池田の武将。三好・織田の間で揺れた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "miy_murashige",
+     "name": "荒木村重",
+     "gen": 3,
+     "col": 6,
+     "relation": "摂津の武将",
+     "years": "1535〜1586",
+     "note": "摂津の武将。織田信長に仕えた後1578年に叛いた",
+     "parents": [],
+     "spouse": null
+    }
+   ]
+  },
+  {
+   "id": "hatakeyama-kawachi",
+   "title": "畠山家（河内）家系図",
+   "name": "畠山家",
+   "era": "室町〜戦国",
+   "crest": "畠山二引両",
+   "note": "河内守護を務めた畠山家を中心に、政長・義就の争いから戦国期の河内支配と三好・木沢との関係を含めた。系譜には諸説あり。",
+   "people": [
+    {
+     "id": "hat_kunikiyo",
+     "name": "畠山国清",
+     "gen": 0,
+     "col": 0,
+     "relation": "守護",
+     "years": "1324〜1362",
+     "note": "畠山家の当主。河内・紀伊・和泉などの守護を務めた",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "hat_motokuni",
+     "name": "畠山基国",
+     "gen": 1,
+     "col": 0,
+     "relation": "当主",
+     "years": "1352〜1406",
+     "note": "畠山家の当主。室町幕府の管領を務めた",
+     "parents": [
+      "hat_kunikiyo"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_mitsuie",
+     "name": "畠山満家",
+     "gen": 2,
+     "col": 0,
+     "relation": "当主",
+     "years": "1372〜1433",
+     "note": "畠山家の当主。幕府政治で重きをなした",
+     "parents": [
+      "hat_motokuni"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_mochikuni",
+     "name": "畠山持国",
+     "gen": 3,
+     "col": 0,
+     "relation": "当主",
+     "years": "1398〜1455",
+     "note": "畠山家の当主。家督争いの火種を残した",
+     "parents": [
+      "hat_mitsuie"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_masanaga",
+     "name": "畠山政長",
+     "gen": 4,
+     "col": 0,
+     "relation": "当主",
+     "years": "1442〜1493",
+     "note": "持国の子。義就と家督を争い、応仁の乱の一因となった",
+     "parents": [
+      "hat_mochikuni"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_yoshinari",
+     "name": "畠山義就",
+     "gen": 4,
+     "col": 2,
+     "relation": "当主",
+     "years": "1437〜1491",
+     "note": "持国の子。政長と争い河内・大和で勢力を維持した",
+     "parents": [
+      "hat_mochikuni"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_hisashun",
+     "name": "畠山尚順",
+     "gen": 5,
+     "col": 0,
+     "relation": "当主",
+     "years": "1476〜1522",
+     "note": "政長の子。河内守護として畠山家を再興しようとした",
+     "parents": [
+      "hat_masanaga"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_tanemasa",
+     "name": "畠山稙長",
+     "gen": 6,
+     "col": 0,
+     "relation": "当主",
+     "years": "1509〜1545",
+     "note": "尚順の子。河内守護を務めたが木沢長政らと対立した",
+     "parents": [
+      "hat_hisashun"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_nagatsune",
+     "name": "畠山長経",
+     "gen": 7,
+     "col": 0,
+     "relation": "当主",
+     "years": "生没年不詳",
+     "note": "稙長の子と伝わる河内守護。戦国期の河内で勢力を維持しようとした",
+     "parents": [
+      "hat_tanemasa"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_takamasa",
+     "name": "畠山高政",
+     "gen": 7,
+     "col": 2,
+     "relation": "当主",
+     "years": "生没年不詳〜1576",
+     "note": "河内守護。1560年代に三好家と争い、河内の支配を失っていった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "hat_akitaka",
+     "name": "畠山秋高",
+     "gen": 8,
+     "col": 2,
+     "relation": "子",
+     "years": "生没年不詳",
+     "note": "高政の子と伝わる。畠山家の存続を図った",
+     "parents": [
+      "hat_takamasa"
+     ],
+     "spouse": null
+    },
+    {
+     "id": "hat_yusa",
+     "name": "遊佐長教",
+     "gen": 6,
+     "col": 4,
+     "relation": "重臣",
+     "years": "生没年不詳〜1551",
+     "note": "畠山家の重臣。河内の実権を握り、三好長慶と対立して戦死した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "hat_yasumi",
+     "name": "安見宗房",
+     "gen": 6,
+     "col": 5,
+     "relation": "重臣",
+     "years": "生没年不詳",
+     "note": "畠山家の重臣。河内南部の支配に関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "hat_kizawa",
+     "name": "木沢長政",
+     "gen": 6,
+     "col": 6,
+     "relation": "大和・河内の武将",
+     "years": "1493〜1542",
+     "note": "畠山家の被官から台頭し、大和・河内で勢力を広げた。1542年に戦死",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "hat_nagayoshi",
+     "name": "三好長慶",
+     "gen": 6,
+     "col": 8,
+     "relation": "畿内の実力者",
+     "years": "1522〜1564",
+     "note": "畿内を支配し、畠山家から河内の実権を奪っていった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "hat_negoro",
+     "name": "根来衆",
+     "gen": 7,
+     "col": 5,
+     "relation": "紀州の僧兵集団",
+     "years": "15〜16世紀",
+     "note": "紀伊根来寺の僧兵集団。畠山・三好の争いにも関わった",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "hat_yukawa",
+     "name": "湯川直春",
+     "gen": 7,
+     "col": 6,
+     "relation": "紀州の武将",
+     "years": "生没年不詳",
+     "note": "紀伊の武将。畠山家や根来衆と関係した",
+     "parents": [],
+     "spouse": null
+    },
+    {
+     "id": "hat_yoshimitsu",
+     "name": "足利義満",
+     "gen": 0,
+     "col": 4,
+     "relation": "室町将軍",
+     "years": "1358〜1408",
+     "note": "室町幕府3代将軍。畠山家など有力守護を統制した",
+     "parents": [],
+     "spouse": null
+    }
+   ]
   }
  ]
 }

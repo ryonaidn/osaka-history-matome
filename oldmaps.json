@@ -128,5 +128,85 @@
   "license": "Public domain",
   "description": "地理専攻會作『最新実測 大阪市街全図』の一部。現在の北区・福島区付近を描き、近代都市化の進む大阪の姿が分かる。",
   "overlay_bounds": null
+ },
+ {
+  "title": "新撰増補大坂大絵図（Shinsen zōho Ōsaka ōezu）",
+  "era": "貞享3年（1686）頃、林吉永作とされる",
+  "holder": "ブリティッシュコロンビア大学図書館（UBC Library）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Newly_compiled_and_enlarged_plan_of_%C5%8Csaka_%2814042582876%29.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Newly_compiled_and_enlarged_plan_of_%C5%8Csaka_(14042582876).jpg",
+  "license": "No known copyright restrictions（Flickr Commons）",
+  "description": "堂社仏閣と諸大名屋敷を描き入れた大坂の大絵図。17世紀後半の大坂城下と町割、堀川網の広がりを読むことができる。UBC図書館の徳川時代日本地図コレクション資料で、画像出典の明記が求められる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "石山本願寺合戦図",
+  "era": "江戸時代作成とされる（1576年の第三次石山合戦を描く）",
+  "holder": "安土城考古博物館",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ishuyama.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ishuyama.jpg",
+  "license": "Public domain",
+  "description": "木版淡彩の合戦配陣図（54.2×68.0cm）。天正4年（1576）5月3日〜7月13日の第三次石山合戦の配陣を、後世に描いたものと推察される。既収録の大阪城天守閣蔵本と描き比べられる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "石山合戦配陣図（野田城・福島城周辺拡大）",
+  "era": "江戸時代中期作成とされる（1576年の合戦を描く）",
+  "holder": "大阪城天守閣",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Nodaj15.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nodaj15.jpg",
+  "license": "Public domain",
+  "description": "石山合戦配陣図の野田城・福島城周辺を拡大した図。現在の北区・福島区付近にあたり、渡辺津や中津川（新淀川開削で消滅）と推測される川筋が読み取れる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "英国海軍省海図 第16号 神戸・大阪（Admiralty Chart No 16）",
+  "era": "1898年9月30日発行",
+  "holder": "英国水路部（UK Hydrographic Office）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Admiralty_Chart_No_16_Kobe_and_Osaka%2C_Published_1898.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_16_Kobe_and_Osaka,_Published_1898.jpg",
+  "license": "Public domain（Wikimedia Commons掲載、1898年発行の海図）",
+  "description": "神戸と大阪の沿岸を描く英国海軍省の航海用海図。大阪湾の水深・航路・港湾施設から、開港後の大阪港と外国貿易の姿を読む。航海には使用できない歴史資料。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "北の大火 焼失区域図（1909年）",
+  "era": "明治42年（1909）",
+  "holder": "Wikimedia Commons掲載資料",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Area_map_of_large_fire_in_Kita%2C_Osaka_in_1909.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Area_map_of_large_fire_in_Kita,_Osaka_in_1909.jpg",
+  "license": "Public domain",
+  "description": "1909年7月31日に北区一帯を焼いた「北の大火」の焼失区域を示す図。近代都市大阪が火災と都市計画にどう向き合ったかを読む資料。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "驚天動地古今絶無大阪火災実況図",
+  "era": "明治42年（1909）、高橋五之助作",
+  "holder": "大阪市立中央図書館",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%E9%A9%9A%E5%A4%A9%E5%8B%95%E5%9C%B0%E5%8F%A4%E4%BB%8A%E7%B5%B6%E7%84%A1%E5%A4%A7%E9%98%AA%E7%81%AB%E7%81%BD%E5%AE%9F%E6%B3%81%E5%9B%B3.png",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E9%A9%9A%E5%A4%A9%E5%8B%95%E5%9C%B0%E5%8F%A4%E4%BB%8A%E7%B5%B6%E7%84%A1%E5%A4%A7%E9%98%AA%E7%81%AB%E7%81%BD%E5%AE%9F%E6%B3%81%E5%9B%B3.png",
+  "license": "Public domain",
+  "description": "1909年の北の大火の実況を描いた図。大阪市立中央図書館所蔵資料を原典とし、焼失区域図と合わせて火災報道の形も読み取れる。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "最新実測 大阪市街全図（北区・福島区拡大）",
+  "era": "明治40年（1907）1月15日発行、地理専攻會作",
+  "holder": "大阪市立中央図書館",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Osaka-Kita-Fukushima-map-1907.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Osaka-Kita-Fukushima-map-1907.jpg",
+  "license": "Public domain",
+  "description": "『最新実測 大阪市街全図』のうち現在の北区・福島区付近を撮影した拡大図。堂島川・土佐堀川沿いの市街化と橋の配置を細部まで読める。",
+  "overlay_bounds": null
+ },
+ {
+  "title": "1937年大阪市電路線図",
+  "era": "昭和12年（1937）、大阪市電気局",
+  "holder": "国立国会図書館デジタルコレクション由来（Wikimedia Commons）",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/1937%E5%B9%B4%E5%A4%A7%E9%98%AA%E5%B8%82%E9%9B%BB%E8%B7%AF%E7%B7%9A%E5%9B%B3.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1937%E5%B9%B4%E5%A4%A7%E9%98%AA%E5%B8%82%E9%9B%BB%E8%B7%AF%E7%B7%9A%E5%9B%B3.jpg",
+  "license": "Public domain",
+  "description": "大阪市電気局による1937年の市電路線図。御堂筋線開通（1933年）後の市電網の広がりから、大大阪時代の公共交通と都市の骨格を読むことができる。",
+  "overlay_bounds": null
  }
 ]
